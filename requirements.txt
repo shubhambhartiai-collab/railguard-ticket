@@ -1,0 +1,7 @@
+cryptography
+qrcode[pil]
+pillow
+opencv-python
+numpy
+streamlit
+pyzbar

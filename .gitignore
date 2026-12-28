@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+railway_private.pem
+railguard.db
+*.env
+.DS_Store
